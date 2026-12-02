@@ -1,0 +1,10 @@
+For Pen&Paper day, I was contemplating drawing a map by hand but ultimately decided to use code to replicate the pen & paper feel.
+
+I am an Urbanism student and this is only my second map made with R and experience with code overall, so I did use AI to draft lines of code to build upon. 
+I then experimented with all the variables and colours to make my map more 'sketchy' and my lines wobbly and looking hand-drawn.
+
+
+As my data base I used OpenStreetMap data for RDS files for a simple map that portrays the main spatial elements of Delft in this scale.
+
+The Rbanism challenge 2026 was such a fun experience for me and I'm completing this November not so intimidated with using code.
+I will definitely be using R and Rstudio for maps in the future and for my graduation.

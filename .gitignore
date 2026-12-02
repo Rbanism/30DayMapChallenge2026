@@ -7,5 +7,8 @@ Rplots.pdf
 # 180 MB NASA DEM downloaded by 08Nov_Utopia/roxanne-vuijk/map.R
 08Nov_Utopia/*/raw/
 
+# 2 MB 4TU sentiment data downloaded by 28Nov_Feeling/soroush-saffarzadeh
+28Nov_Feeling/*/Data/
+
 # keep the raw email submissions exactly as received
 !/raw/**
